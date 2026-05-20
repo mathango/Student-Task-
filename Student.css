@@ -1,0 +1,157 @@
+body{
+	font-family: Arial, sans-serif;
+	min-height: 100vh;
+}
+
+.navbar{
+	box-shadow:0px 2px 8px #6297371a;
+	background:linear-gradient(90deg,hwb(73 4% 52%),#924565); /* college blue */
+}
+
+.card{
+	border:none;
+	border-radius:12px;
+	box-shadow:0 6px 20px lch(44.81% 79.39 35.55 / 0.08);
+}
+
+.task-card{margin-top:10px;padding:15px}
+
+/* Hero styles */
+.hero{background:rgba(255,255,255,0.85);border-radius:12px;padding:2rem;margin-top:1rem}
+
+/* Footer */
+footer{background:#00274C;color:#fff;padding:2rem 0;margin-top:2rem}
+footer a{color:#fff}
+
+.stats{min-height:80px;display:flex;flex-direction:column;justify-content:center}
+.stat-number{font-weight:700;font-size:1.4rem;color:#00274C}
+
+.carousel .carousel-item{min-height:80px}
+
+.back-to-top{position:fixed;right:20px;bottom:24px;border-radius:50%;width:44px;height:44px;display:flex;align-items:center;justify-content:center;z-index:2000}
+
+/* Mobile: avoid fixed background for performance */
+@media (max-width: 767px) {
+	body { background-attachment: scroll; }
+	.hero { padding: 1rem; }
+}
+
+.completed{text-decoration:line-through;opacity:.6}
+
+.btn-full{width:100%}
+
+/* Student Tasks Form Styling */
+#student-portal .card {
+	background: linear-gradient(135deg, #f5f7fa 0%, #ffffff 100%);
+	border: 2px solid #e8ecf1;
+}
+
+#student-portal .card-body h4 {
+	color: #2c3e50;
+	font-weight: 600;
+	border-bottom: 3px solid #3498db;
+	padding-bottom: 12px;
+	margin-bottom: 20px !important;
+}
+
+#student-portal .form-label {
+	color: #34495e;
+	font-weight: 600;
+	margin-bottom: 8px;
+}
+
+#student-portal .form-control,
+#student-portal .form-select {
+	border: 2px solid #e8ecf1;
+	border-radius: 8px;
+	padding: 10px 12px;
+	transition: all 0.3s ease;
+	background-color: #fafbfc;
+}
+
+#student-portal .form-control:focus,
+#student-portal .form-select:focus {
+	border-color: #3498db;
+	background-color: #ffffff;
+	box-shadow: 0 0 8px rgba(52, 152, 219, 0.2);
+}
+
+#student-portal .card-header {
+	background: linear-gradient(135deg, #3498db 0%, #2980b9 100%);
+	color: white;
+	border-radius: 12px 12px 0 0;
+	padding: 18px 20px;
+}
+
+#student-portal .card-header h4 {
+	color: white;
+	border-bottom: none;
+	padding-bottom: 0;
+	margin-bottom: 0;
+}
+
+#student-portal .input-group-text {
+	background-color: #e8f4f8;
+	border: 2px solid #3498db;
+	color: #3498db;
+}
+
+#student-portal .input-group .form-control {
+	border: 2px solid #3498db;
+}
+
+/* Task Card Priority Colors */
+.task-card.priority-high {
+	border-left: 5px solid #e74c3c;
+	background: linear-gradient(to right, #ffe5e5 0%, #ffffff 10%);
+}
+
+.task-card.priority-medium {
+	border-left: 5px solid #f39c12;
+	background: linear-gradient(to right, #fff5e5 0%, #ffffff 10%);
+}
+
+.task-card.priority-low {
+	border-left: 5px solid #27ae60;
+	background: linear-gradient(to right, #e5f9e5 0%, #ffffff 10%);
+}
+
+.task-card .priority-badge {
+	padding: 5px 12px;
+	border-radius: 20px;
+	font-size: 0.85rem;
+	font-weight: 600;
+	display: inline-block;
+	margin-top: 8px;
+}
+
+.task-card.priority-high .priority-badge {
+	background-color: #fadbd8;
+	color: #c0392b;
+}
+
+.task-card.priority-medium .priority-badge {
+	background-color: #fdebd0;
+	color: #d68910;
+}
+
+.task-card.priority-low .priority-badge {
+	background-color: #d5f4e6;
+	color: #1e8449;
+}
+
+/* Button Styling */
+#student-portal .btn-primary {
+	background: linear-gradient(135deg, #3498db 0%, #2980b9 100%);
+	border: none;
+	border-radius: 8px;
+	padding: 10px 20px;
+	font-weight: 600;
+	transition: all 0.3s ease;
+}
+
+#student-portal .btn-primary:hover {
+	background: linear-gradient(135deg, #2980b9 0%, #1f618d 100%);
+	transform: translateY(-2px);
+	box-shadow: 0 4px 12px rgba(52, 152, 219, 0.4);
+}
